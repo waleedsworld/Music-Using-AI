@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.agent-tmp/
+
+# MoviePy temp files (the bundled final_male/ & final_female/ demos are kept)
+*TEMP_MPY_*
+
+# macOS
+.DS_Store
+._*
